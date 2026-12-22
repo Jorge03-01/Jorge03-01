@@ -1,4 +1,4 @@
- &#x20;\<div align="center">
+<div align="center">
 
 # JORGE ANDRÉS MÁRQUEZ ACOSTA
 
@@ -6,9 +6,12 @@
 
 *Transformando datos en información para tomar mejores decisiones.*
 
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
 
-\</div>
+</div>
 
 ---
 
@@ -31,15 +34,27 @@ Me interesa transformar grandes volúmenes de información en conocimiento útil
 
 **Lenguajes y bases de datos**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,postgresql,jupyter](https://skillicons.dev/icons?i=python,postgresql,jupyter)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,postgresql" alt="Python y PostgreSQL" />
+</p>
 
 **Análisis y Business Intelligence**
 
-\<p> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Power_Query-0078D4?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Power_Query-0078D4?style=for-the-badge\&logo=microsoft\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Power_Query-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query" />
+</p>
 
 **Visualización y desarrollo**
 
-\<p> \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
 
 ---
 
@@ -104,23 +119,16 @@ Proyecto de análisis de datos desarrollado mediante notebooks, orientado a la e
 
 ## 🤝 Conectemos
 
-\<p align="center">
-\<a href="[https://github.com/Jorge03-01](https://github.com/Jorge03-01)">
-\<img src="[https://img.shields.io/badge/GitHub-Mi_portafolio-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Mi_portafolio-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/jorge-andres-marquez-acosta-62a9172b6/](https://www.linkedin.com/in/jorge-andres-marquez-acosta-62a9172b6/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="[https://youtube.com/@esencialtipsexcel?si=hal_SQUGFZZyArfU](https://youtube.com/@esencialtipsexcel?si=hal_SQUGFZZyArfU)">
-\<img src="[https://img.shields.io/badge/YouTube-Esencial_Tips_Excel-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Esencial_Tips_Excel-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />
-\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Jorge03-01"><img src="https://img.shields.io/badge/GitHub-Mi_portafolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/jorge-andres-marquez-acosta-62a9172b6/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://youtube.com/@esencialtipsexcel?si=hal_SQUGFZZyArfU"><img src="https://img.shields.io/badge/YouTube-Esencial_Tips_Excel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
 
-\<div align="center">
+<div align="center">
 
 ### 🚀 APRENDER • ANALIZAR • INNOVAR
 
 *Gracias por visitar mi perfil.*
 
-\</div>
-
+</div>
