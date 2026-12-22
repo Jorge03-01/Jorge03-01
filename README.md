@@ -1,6 +1,6 @@
 <div align="center">
 
-# ¡Hola! Jorge Andrés 
+# ¡Hola! soy Jorge Andrés 
 
 ### DATA ANALYST | BUSINESS INTELLIGENCE
 
