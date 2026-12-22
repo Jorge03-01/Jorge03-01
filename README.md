@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ &#x20;\<div align="center">
 
 # JORGE ANDRÉS MÁRQUEZ ACOSTA
 
@@ -123,3 +123,4 @@ Proyecto de análisis de datos desarrollado mediante notebooks, orientado a la e
 *Gracias por visitar mi perfil.*
 
 \</div>
+
