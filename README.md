@@ -1,6 +1,6 @@
 <div align="center">
 
-# JORGE ANDRÉS MÁRQUEZ ACOSTA
+# ¡Hola! Jorge Andrés 
 
 ### DATA ANALYST | BUSINESS INTELLIGENCE
 
@@ -90,9 +90,27 @@ Análisis exploratorio de datos enfocado en estudiar la relación entre congesti
 
 ### 📈 03. Analysis Everpeak
 
-Proyecto de análisis de datos desarrollado mediante notebooks, orientado a la exploración y comprensión de información.
+**Análisis de correlación de actividad, compras e ingresos (NovaMarket)**
 
-**Herramientas:** Python y Jupyter Notebook.
+Análisis exploratorio sobre 1.500 usuarios para identificar qué métricas de actividad y compra podrían estar asociadas con el ingreso mensual, y así plantear hipótesis para análisis posteriores.
+
+- Preparación de datos con un filtro de usuarios con visitas en los últimos 30 días.
+- Exploración visual con heatmap, pairplot y diagramas de dispersión.
+- Correlación de Pearson y Spearman, coeficiente punto-biserial y V de Cramér.
+- Interpretación orientada al negocio, diferenciando correlación de causalidad.
+
+| Relación analizada | Resultado | Lectura |
+| ------------------ | --------- | ------- |
+| Visitas y compras | Pearson 0,299 · Spearman 0,280 | Asociación positiva de débil a moderada |
+| Suscripción e ingresos mensuales | Punto-biserial 0,063 | Asociación prácticamente nula |
+
+**Recomendaciones:** probar estrategias de interacción previa a la compra mediante experimentos controlados y no usar la suscripción como único criterio de segmentación.
+
+**Limitaciones:** el análisis no establece causalidad ni controla campañas, antigüedad o promociones.
+
+**Próximos pasos:** análisis por cohortes y segmentación por dispositivo y región.
+
+**Herramientas:** Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn y Jupyter Notebook.
 
 🔗 [Explorar proyecto](https://github.com/Jorge03-01/analysis-everpeak)
 
@@ -124,11 +142,3 @@ Proyecto de análisis de datos desarrollado mediante notebooks, orientado a la e
   <a href="https://www.linkedin.com/in/jorge-andres-marquez-acosta-62a9172b6/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://youtube.com/@esencialtipsexcel?si=hal_SQUGFZZyArfU"><img src="https://img.shields.io/badge/YouTube-Esencial_Tips_Excel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
-
-<div align="center">
-
-### 🚀 APRENDER • ANALIZAR • INNOVAR
-
-*Gracias por visitar mi perfil.*
-
-</div>
